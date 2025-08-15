@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hello World Studio</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <a href="/" class="logo-link">
+                <h1 class="logo">Hello World Studio</h1>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#services">Services</a></li>
+                <li><a href="#portfolio">Projects</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#socials" class="btn-accent">Socials</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h2>Crafting Unique Visual Identities</h2>
+            <p>I help small businesses and entrepreneurs stand out with bespoke graphic designs, digital illustrations, and professionally edited photos and videos that bring their brand vision to life.</p>
+            <a href="#contact" class="btn-primary">Work With Me</a>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="section">
+        <h2 class="section-title">Services</h2>
+        <div class="service-card">
+            <h3>Graphic & Brand Design</h3>
+            <p>Creating unique logos, branding materials, and visual identities tailored to your business needs.</p>
+        </div>
+        <div class="service-card">
+            <h3>Digital Illustration</h3>
+            <p>Handcrafted digital artwork and illustrations for marketing, publications, or personal projects.</p>
+        </div>
+        <div class="service-card">
+            <h3>Photo & Video Editing</h3>
+            <p>Professional editing and enhancement of photos and videos to elevate your visual storytelling.</p>
+        </div>
+    </section>
+
+    <!-- Portfolio -->
+    <section id="portfolio" class="section">
+        <h2 class="section-title">Recent Projects</h2>
+        <div class="portfolio-grid">
+            <div class="portfolio-item">
+                <img src="assets/images/img1.jpg" alt="Project 1">
+                Project 1
+            </div>
+            <div class="portfolio-item">
+                <img src="assets/images/img2.jpg" alt="Project 2">
+                Project 2
+            </div>
+            <div class="portfolio-item">
+                <img src="assets/images/img3.jpg" alt="Project 3">
+                Project 3
+            </div>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section">
+        <h2 class="section-title">About Me</h2>
+        <p>I’m a Junior Web Developer passionate about creating websites that look great and work seamlessly. My focus is on building solutions that help clients grow their online presence.</p>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section contact-section">
+        <h2 class="section-title">Get in Touch</h2>
+        <form class="contact-form">
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="email" name="email" placeholder="Your Email" required>
+            <textarea name="message" placeholder="Your Message" required></textarea>
+            <button type="submit" class="btn-primary">Send Message</button>
+        </form>
+    </section>
+
+    <!-- Socials -->
+    <section id="socials" class="section">
+        <h2 class="section-title">Connect With Me</h2>
+        <div class="social-links">
+            <a href="https://facebook.com" target="_blank"><img src="assets/images/facebook.png" alt="Facebook"></a>
+            <a href="https://twitter.com" target="_blank"><img src="assets/images/x.png" alt="Twitter"></a>
+            <a href="https://instagram.com" target="_blank"><img src="assets/images/instagram.png" alt="Instagram"></a>
+            <a href="https://wa.me" target="_blank"><img src="assets/images/whatsapp.png" alt="WhatsApp"></a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>© 2025 Hello World Studio. All Rights Reserved.</p>
+    </footer>
+
+    <!-- ===== Contact Popup ===== -->
+    <div class="popup-overlay">
+        <div class="popup-content">
+            <span class="popup-close">&times;</span>
+            <h2>Contact Me</h2>
+            <form class="popup-form">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <textarea placeholder="Your Message" required></textarea>
+                <button type="submit">Send Message</button>
+            </form>
+        </div>
+    </div>
+
+</body>
+</html>
